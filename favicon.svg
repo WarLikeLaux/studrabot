@@ -1,10 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
-  <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#748ffc" />
-      <stop offset="100%" stop-color="#4c6ef5" />
-    </linearGradient>
-  </defs>
-  <rect width="256" height="256" rx="60" fill="url(#g)" />
-  <text x="50%" y="53%" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="130" fill="#ffffff" text-anchor="middle" dominant-baseline="middle" letter-spacing="-2">МГ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 46" stroke-linecap="round" stroke-linejoin="round">
+  <path fill="#244bfc" d="M1 12q14-3 25 5 10-8 25-6v30q-14-2-25 4-11-6-25-3Z"/>
+  <path fill="#fffdf5" stroke="#244bfc" stroke-width="3" d="M6 4q12 0 20 9 8-9 20-9v30q-12-1-20 7-8-8-20-7ZM26 14v26"/>
+  <path d="M12 14q4 1 8 4m-8 3q4 1 8 4" stroke="#244bfc" stroke-width="2.6"/>
+  <path fill="#ffbf13" d="m33 9 6-3v17l-3-2-3 4Z"/>
 </svg>

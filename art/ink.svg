@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" d="M21.87 2.91c-.28-.24-.73-.31-1.28-.11L2.41 9.84c-1.24.49-1.24 1.18-.19 1.52l4.68 1.46 10.85-6.85c.5-.31.96-.14.59.19l-8.8 7.94-.32 4.77c.47 0 .68-.21.94-.46l2.27-2.21 4.73 3.49c.87.48 1.5.23 1.71-.81l3.26-15.02c.1-.46.02-.75-.26-.95Z"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="star" viewBox="0 0 50 54"><path fill="#ffc316" stroke="#181716" stroke-linejoin="round" stroke-width="2.6" d="M29 2C25 17 20 22 2 24c16 5 18 10 18 27 6-15 11-21 27-22C31 23 29 18 29 2Z"/></symbol>
+  <symbol id="clock" viewBox="0 0 64 64">
+    <g transform="rotate(-12 32 32)"><path d="M23 51 18 59m26-8 5 8M31 13V6m-5 0 10-.4M9 34C8 5 55 5 55 34c1 31-48 30-46 0Zm6-15L6 10c6-7 11-7 16-4l-7 13ZM42 7q8-5 16 4l-10 8Z"/>
+    <path d="M31 19v3m14 11h-2M31 46v3M18 33h2m12-7v9l6 4"/></g>
+  </symbol>
+  <symbol id="cap" viewBox="0 0 64 64"><path d="M3 23 31 9l30 11-29 15ZM14 29l2 13q17 12 33-2l.5-13M32 22l22 4 2 16-3 7 7-2-4-5M22 39l.2 4m5-2v4"/></symbol>
+  <symbol id="pages" viewBox="0 0 64 64"><path d="M7 16l11-2m-11 2L5 54l32 4 1-7M17 9l10 1m-10-1-5 39 33 4 1-5M26 4l29 6-6 38-31-7Zm5 10 16 3m-17 4 14 3m-15 4 7 2"/><path fill="#fff4bd" d="M34 41q5 3 8 8l17-19 3 4-20 23-12-14Z"/></symbol>
+  <symbol id="pen" viewBox="0 0 64 64"><path d="m10 41 33-34q3-3 7 0l6 6q3 3 0 6L23 52 5 58ZM37 14l12 12M10 41q3-2 4 3 5-1 5 4 3-1 4 4M19 44l22-23M8 50l5 5M32 55q10-6 12-3c3 7 10-6 15-3"/></symbol>
+</svg>
